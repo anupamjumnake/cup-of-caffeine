@@ -1,0 +1,7 @@
+.checkout { display: grid; gap: 10px; margin-top: 14px; }
+.checkout label { display: grid; gap: 4px; font-weight: 600; }
+.checkout input { width: 100%; padding: 10px; font: inherit; border: 1px solid var(--espresso); border-radius: 8px; background: #fff; color: var(--espresso); }
+.note { font-size: 14px; }
+.status { padding: 32px 20px; display: grid; gap: 14px; text-align: center; }
+.status h1 { text-transform: capitalize; }
+.status li { display: list-item; list-style: none; border: 0; padding: 0; }
